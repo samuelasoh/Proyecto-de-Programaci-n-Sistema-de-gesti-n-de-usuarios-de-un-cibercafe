@@ -1,6 +1,5 @@
 """
 SISTEMA DE GESTION DE CIBER CAFE
-Temas: POO, JSON, TXT, Diccionarios, Funciones, Bucles
 """
 
 import os, json, time
